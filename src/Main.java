@@ -10,7 +10,7 @@ public class Main {
             UIManager.put("TextField.font", Tema.FONTE_CORPO);
             UIManager.put("Label.font", Tema.FONTE_CORPO);
         } catch (Exception ignored) {}
-
+        
         GerenciadorJson.carregarConfig();
 
         SwingUtilities.invokeLater(() -> {
